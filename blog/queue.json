@@ -1,7 +1,16 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "videodiagnostika-kanalizatsii-kogda-nuzhna",
+      "path": "articles/videodiagnostika-kanalizatsii-kogda-nuzhna.md",
+      "title": "Видеодиагностика канализации: когда нужна камера в трубе",
+      "description": "Видеодиагностика канализации в Екатеринбурге: когда смотреть трубу камерой, что она показывает, сколько стоит и как подготовиться к приезду мастера.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/a0ab14c432c8/videodiagnostika-kanalizatsii-kogda-nuzhna/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
