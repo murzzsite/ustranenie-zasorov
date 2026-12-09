@@ -612,3 +612,14 @@ mark.ph { background: var(--mustard); color: var(--ink); padding: 0 4px; }
 @media (max-width: 899px) {
   .foot--inner .foot__phone { font-size: 8.7vw; }
 }
+
+/* ---------- наши работы ---------- */
+.works { background: var(--paper); color: var(--ink); }
+.works__wrap { display: block; }
+.works__h { margin-bottom: 20px; }
+.works__lead { color: var(--muted); max-width: 40ch; margin-bottom: clamp(32px, 4vw, 56px); }
+.works__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
+.wk { margin: 0; }
+.wk img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; border-radius: 4px; background: var(--paper-2); }
+.wk figcaption { padding-top: 10px; font-size: var(--step-small); line-height: 1.35; }
+@media (max-width: 900px) { .works__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } }
