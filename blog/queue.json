@@ -1,15 +1,15 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "videodiagnostika-kanalizatsii-kogda-nuzhna",
       "title": "Видеодиагностика канализации: когда нужна камера в трубе",
+      "url": "https://prochistka-kanalizatsii.ru/blog/videodiagnostika-kanalizatsii-kogda-nuzhna/",
       "date": "2026-12-09"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "zasor-kanalizatsii-v-chastnom-dome",
       "title": "Засор канализации в частном доме: как найти причину и что делать",
