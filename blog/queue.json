@@ -1,33 +1,24 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
   "updated": "2026-12-14",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "prochistka-kolodtsev-i-naruzhnoj-kanalizatsii",
-      "path": "articles/prochistka-kolodtsev-i-naruzhnoj-kanalizatsii.md",
       "title": "Прочистка колодцев и наружной канализации: когда нужна и как проходит",
-      "description": "Как понять, что забита наружная сеть или колодец, чем помогает гидродинамическая промывка, сколько стоит метр и как подготовиться к выезду.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/9c7f5300828e/prochistka-kolodtsev-i-naruzhnoj-kanalizatsii/"
+      "date": "2026-12-16"
     },
     {
       "slug": "zamerzla-kanalizatsionnaya-truba-zimoj",
-      "path": "articles/zamerzla-kanalizatsionnaya-truba-zimoj.md",
       "title": "Замёрзла канализационная труба зимой: что делать и чего избегать",
-      "description": "Как отличить ледяную пробку от обычного засора, что нельзя делать с замёрзшей трубой и когда нужна разморозка с выездом мастера в Екатеринбурге.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/4eea16c5e997/zamerzla-kanalizatsionnaya-truba-zimoj/"
+      "date": "2026-12-23"
     },
     {
       "slug": "zasor-kanalizatsii-v-kvartire",
-      "path": "articles/zasor-kanalizatsii-v-kvartire.md",
       "title": "Засор канализации в квартире: что делать, когда вода не уходит",
-      "description": "Вода не уходит из ванны, раковины или унитаза: как понять, где засор, что проверить самому и когда вызывать мастера в Екатеринбурге.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/922728df45b0/zasor-kanalizatsii-v-kvartire/"
+      "date": "2026-12-30"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "videodiagnostika-kanalizatsii-kogda-nuzhna",
