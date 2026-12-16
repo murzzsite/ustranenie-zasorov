@@ -1,13 +1,8 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "prochistka-kolodtsev-i-naruzhnoj-kanalizatsii",
-      "title": "Прочистка колодцев и наружной канализации: когда нужна и как проходит",
-      "date": "2026-12-16"
-    },
     {
       "slug": "zamerzla-kanalizatsionnaya-truba-zimoj",
       "title": "Замёрзла канализационная труба зимой: что делать и чего избегать",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "prochistka-kolodtsev-i-naruzhnoj-kanalizatsii",
+      "title": "Прочистка колодцев и наружной канализации: когда нужна и как проходит",
+      "url": "https://prochistka-kanalizatsii.ru/blog/prochistka-kolodtsev-i-naruzhnoj-kanalizatsii/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "videodiagnostika-kanalizatsii-kogda-nuzhna",
       "title": "Видеодиагностика канализации: когда нужна камера в трубе",
