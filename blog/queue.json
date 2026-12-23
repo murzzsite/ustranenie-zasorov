@@ -1,13 +1,17 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
-  "updated": "2026-12-22",
-  "awaiting": [],
-  "scheduled": [
+  "updated": "2026-12-23",
+  "awaiting": [
     {
-      "slug": "zamerzla-kanalizatsionnaya-truba-zimoj",
-      "title": "Замёрзла канализационная труба зимой: что делать и чего избегать",
-      "date": "2026-12-23"
-    },
+      "slug": "chto-soobshit-masteru-pered-vyezdom",
+      "path": "articles/chto-soobshit-masteru-pered-vyezdom.md",
+      "title": "Что сообщить мастеру по прочистке канализации перед выездом",
+      "description": "Как подготовить запрос на прочистку канализации в Екатеринбурге, чтобы мастеру было проще оценить задачу.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/95b865a089fc/chto-soobshit-masteru-pered-vyezdom/"
+    }
+  ],
+  "scheduled": [
     {
       "slug": "zasor-kanalizatsii-v-kvartire",
       "title": "Засор канализации в квартире: что делать, когда вода не уходит",
@@ -15,6 +19,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "zamerzla-kanalizatsionnaya-truba-zimoj",
+      "title": "Замёрзла канализационная труба зимой: что делать и чего избегать",
+      "url": "https://prochistka-kanalizatsii.ru/blog/zamerzla-kanalizatsionnaya-truba-zimoj/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "prochistka-kolodtsev-i-naruzhnoj-kanalizatsii",
       "title": "Прочистка колодцев и наружной канализации: когда нужна и как проходит",
