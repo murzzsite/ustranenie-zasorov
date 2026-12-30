@@ -1,6 +1,6 @@
 {
   "site": "https://prochistka-kanalizatsii.ru",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [
     {
       "slug": "chto-soobshit-masteru-pered-vyezdom",
@@ -11,14 +11,14 @@
       "preview_url": "https://prochistka-kanalizatsii.ru/blog/preview/95b865a089fc/chto-soobshit-masteru-pered-vyezdom/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "zasor-kanalizatsii-v-kvartire",
       "title": "Засор канализации в квартире: что делать, когда вода не уходит",
+      "url": "https://prochistka-kanalizatsii.ru/blog/zasor-kanalizatsii-v-kvartire/",
       "date": "2026-12-30"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "zamerzla-kanalizatsionnaya-truba-zimoj",
       "title": "Замёрзла канализационная труба зимой: что делать и чего избегать",
